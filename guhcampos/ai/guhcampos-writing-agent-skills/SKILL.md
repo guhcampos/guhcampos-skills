@@ -2,14 +2,14 @@
 date created: 2026-08-24 19:13:24
 date modified: 2026-10-21 20:03:45
 date-created: 2026-11-02 21:28:16
-date-modified: 2026-11-07 10:53:36
+date-modified: 2026-11-07 11:13:46
 description: Use when writing or modifying agent skills.
 metadata:
   author: Gustavo Campos
   version: 1.0.0
 name: guhcampos-writing-agent-skills
 skill-generated: false
-tags: [tech/ai/agent-skill]
+tags: [tech/ai, tech/ai/agent-skill]
 ---
 
 # WRITING AGENT SKILLS

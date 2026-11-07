@@ -3,13 +3,13 @@ compatibility: Terraform Projects, Hashicorp Terraform 1.15+
 date created: 2026-06-16 11:29:14
 date modified: 2026-08-24 19:04:19
 date-created: 2026-11-02 21:28:16
-date-modified: 2026-11-07 10:31:25
+date-modified: 2026-11-07 11:15:39
 description: Work on Terraform workspaces. Create and Modify Infrastructure using Terraform. Test, Commit and Push code on Terraform based repositories.
 metadata:
   author: Gustavo Campos
   version: 1.0.0
 name: guhcampos-coding-terraform
-tags: [tech/ai/agent-skill]
+tags: ["sre", cloud-infrastructure, coding, infrastructure-as-code, tech/ai/agent-skill, tech/software/devops, tech/software/terraform]
 ---
 
 # COMMON CODING: TERRAFORM

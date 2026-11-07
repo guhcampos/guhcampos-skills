@@ -3,13 +3,13 @@ compatibility: All Programming Languages.
 date created: 2026-07-29 16:23:46
 date modified: 2026-09-04 14:36:56
 date-created: 2026-11-02 21:28:16
-date-modified: 2026-11-07 10:29:13
+date-modified: 2026-11-07 11:14:40
 description: Use for writing code in any language.
 metadata:
   author: Gustavo Campos
   version: 1.0.0
 name: guhcampos-coding
-tags: [tech/ai/agent-skill]
+tags: ["clean-code", "coding", coding-best-practices, tech/ai/agent-skill]
 ---
 
 # COMMON CODING
