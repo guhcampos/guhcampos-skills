@@ -1,9 +1,0 @@
-#!/bin/bash
-
-DEST_PATH="${HOME}/.agents/skills/."
-SOURCE_PATH="$(dirname ${BASH_SOURCE[0]})/guhcampos"
-
-echo "source ${SOURCE_PATH}"
-echo "dest:  ${DEST_PATH}"
-
-ln -sf "${SOURCE_PATH}" "${DEST_PATH}"

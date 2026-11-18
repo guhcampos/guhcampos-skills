@@ -8,7 +8,7 @@ metadata:
   author: Gustavo Campos
   version: 1.2.0
 name: guhcampos-coding-python
-tags: [coding, tech/ai/agent-skill, tech/software/python]
+tags: [tech/coding, tech/ai/agent-skill, tech/software/python]
 ---
 
 # COMMON CODE: PYTHON

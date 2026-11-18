@@ -6,7 +6,7 @@ date-modified: 2026-11-07 11:15:43
 description: Used to design, create and edit Grafana dashboards, panels, data source queries and related tasks.
 metadata: '{"author": "Gustavo Campos", "version": "1.0.0"}'
 name: guhcampos-grafana-dashboards
-tags: [dashboard, tech/ai/agent-skill, tech/software/grafana]
+tags: [organization/dashboard, tech/ai/agent-skill, tech/software/grafana]
 ---
 
 # WRITING GRAFANA DASHBOARDS

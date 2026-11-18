@@ -1,11 +1,10 @@
 ---
-aliases: [Istio Upgrade Procedure]
-date created: 2026-05-05 21:28:05
-date modified: 2026-09-18 09:58:12
+date-created: 2026-11-02 21:28:16
+date-modified: 2026-11-16 11:07:00
 description: Generic Istio upgrade procedure designed as a general guideline for service mesh upgrades.
 linter-yaml-title-alias: Istio Upgrade Procedure
 metadata:
-    author: "Gustavo Campos"
+    author: "Gustavo Campos <guhcampos@users.noreply.github.com>"
     version: "1.1.0"
 name: common-istio-upgrade
 tags: [tech/ai/agent-skill]

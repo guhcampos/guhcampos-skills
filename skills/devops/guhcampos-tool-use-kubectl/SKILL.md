@@ -1,6 +1,8 @@
 ---
 date created: 2026-04-22 12:59:42
 date modified: 2026-09-04 09:50:03
+date-created: 2026-11-02 21:28:16
+date-modified: 2026-11-18 16:50:50
 description: | 
     Manage kubernetes resources using `kubectl`.
     Manage `kubectl` configuration and context.

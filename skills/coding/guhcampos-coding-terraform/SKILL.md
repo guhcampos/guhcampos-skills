@@ -9,7 +9,7 @@ metadata:
   author: Gustavo Campos
   version: 1.0.0
 name: guhcampos-coding-terraform
-tags: ["sre", cloud-infrastructure, coding, infrastructure-as-code, tech/ai/agent-skill, tech/software/devops, tech/software/terraform]
+tags: ["tech/discipline/site-reliability-engineering", tech/infrastructure/cloud-infrastructure, tech/coding, tech/discipline/infrastructure-as-code, tech/ai/agent-skill, tech/software/devops, tech/software/terraform]
 ---
 
 # COMMON CODING: TERRAFORM
