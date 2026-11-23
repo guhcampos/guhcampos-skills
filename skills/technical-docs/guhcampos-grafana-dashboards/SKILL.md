@@ -1,6 +1,4 @@
 ---
-date created: 2026-10-15 15:49:12
-date modified: 2026-10-15 15:52:37
 date-created: 2026-11-02 21:28:16
 date-modified: 2026-11-07 11:15:43
 description: Used to design, create and edit Grafana dashboards, panels, data source queries and related tasks.

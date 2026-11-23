@@ -8,6 +8,7 @@ metadata:
     version: "1.1.0"
 name: common-istio-upgrade
 tags: [tech/ai/agent-skill]
+status: GOOD
 ---
 
 # ISTIO UPGRADE PROCEDURE

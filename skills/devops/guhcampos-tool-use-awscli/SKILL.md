@@ -7,6 +7,7 @@ metadata:
   version: 1.0.0
 name: guhcampos-tool-use-awscli
 tags: [tech/ai/agent-skill, tech/software/aws, tech/software/granted, tech/software/k9s, tech/software/kubernetes, tech/software/os/macos]
+status: GOOD
 ---
 
 # TOOL USE: `aws` CLI

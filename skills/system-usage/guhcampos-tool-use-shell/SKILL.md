@@ -10,6 +10,7 @@ resources:
   - "[[01 Resources/Software/ag - silver searcher|ag - silver searcher]]"
 tags: [tech/ai/agent-skill]
 type: AgentSkill
+status: NEEDS-WORK
 ---
 
 # TOOL USE: SHELL

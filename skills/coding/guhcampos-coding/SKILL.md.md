@@ -9,7 +9,7 @@ metadata:
   author: Gustavo Campos
   version: 1.0.0
 name: guhcampos-coding
-tags: ["tech/coding", "tech/discipline/clean-code", tech/ai/agent-skill, tech/discipline/coding-best-practices]
+tags: ["tech/coding", "tech/practices/clean-code", tech/ai/agent-skill, tech/practices/coding-best-practices]
 ---
 
 # COMMON CODING

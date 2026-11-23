@@ -5,12 +5,12 @@ date-created: 2026-11-02 21:28:16
 date-modified: 2026-11-08 16:36:16
 description: Writing documentation for projects, systems or logging work, including README files, plans, specs, skills and technical docs.
 metadata: '{"author":"Gustavo Campos","version":"1.0.0"}'
-name: common-writing-documentation
+name: guhcampos-writing-documentation
 tags:
   [
     tech/ai/agent-skill,
-    tech/discipline/technical-documentation,
-    tech/discipline/technical-writing,
+    tech/practices/technical-documentation,
+    tech/practices/technical-writing,
   ]
 ---
 

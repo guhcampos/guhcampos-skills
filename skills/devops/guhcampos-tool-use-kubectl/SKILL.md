@@ -1,6 +1,5 @@
 ---
-date created: 2026-04-22 12:59:42
-date modified: 2026-09-04 09:50:03
+
 date-created: 2026-11-02 21:28:16
 date-modified: 2026-11-18 16:50:50
 description: | 
@@ -11,6 +10,7 @@ metadata:
   version: 1.0.0
 name: common-tool-use-kubectl
 tags: [tech/ai/agent-skill, tech/software/kubectl, tech/software/kubernetes]
+status: GOOD
 ---
 
 # TOOL USE: `kubectl`
