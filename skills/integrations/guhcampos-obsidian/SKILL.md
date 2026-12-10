@@ -1,12 +1,8 @@
 ---
 author:
   - '{"author":"Gustavo Campos","version":"1.2.0"}'
-date-created: 2026-11-07 11:31:18
-date-modified: 2026-11-16 15:42:37
-descri: Use to access any Obsidian Vaults or when requested to interact with Obsidian.
+description: Use to access any Obsidian Vaults or when requested to interact with Obsidian.
 name: guhcampos-obsidian
-tags: [organization/second-brain, tech/ai/agent-memory, tech/software/obsidian]
-status: NEEDS-WORK
 ---
 
 # GUHCAMPOS: OBSIDIAN VAULT INTEGRATION

@@ -1,9 +1,3 @@
----
-date-created: 2026-11-07 10:22:18
-date-modified: 2026-11-16 11:02:56
-tags: []
----
-
 # GUHCAMPOS-SKILLS
 
 Look, I get it: there are a billion `whatever-agent-skills` repositories on Github, and yeah, this is just another one. I was version controlling my skills anyway and I decided to make this repository public.
