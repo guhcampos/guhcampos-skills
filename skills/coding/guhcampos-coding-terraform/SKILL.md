@@ -22,7 +22,6 @@ These rules are **enforced** and **non-negotiable**:
 - **Never** rely on or suggest manual state editing (`terraform state <cmd>`).
   - Leverage Terraform refactoring modules such as `moved` and `removed` blocks instead.
 
-
 ## INSTRUCTIONS
 
 When making modifications to Terraform code, **never** assume they are correct just by reading the

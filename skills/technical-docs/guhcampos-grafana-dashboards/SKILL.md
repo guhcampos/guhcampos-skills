@@ -13,4 +13,5 @@ tags: [organization/dashboard, tech/ai/agent-skill, tech/software/grafana]
 
 ### REGULAR EXPRESSIONS
 
-- **All** regular expressions must be Javascript-safe. Using Golang or Python Regex features will break a dashboard.
+- **All** regular expressions must be Javascript-safe. Using Golang or Python Regex features will
+  break a dashboard.
