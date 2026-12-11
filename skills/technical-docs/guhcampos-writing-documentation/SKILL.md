@@ -1,17 +1,7 @@
 ---
-date created: 2026-09-03 13:08:24
-date modified: 2026-09-04 10:28:18
-date-created: 2026-11-02 21:28:16
-date-modified: 2026-11-08 16:36:16
 description: Writing documentation for projects, systems or logging work, including README files, plans, specs, skills and technical docs.
 metadata: '{"author":"Gustavo Campos","version":"1.0.0"}'
 name: guhcampos-writing-documentation
-tags:
-  [
-    tech/ai/agent-skill,
-    tech/practices/technical-documentation,
-    tech/practices/technical-writing,
-  ]
 ---
 
 # WRITING DOCUMENTATION
@@ -62,7 +52,6 @@ The `AGENTS.md` _should_ not be modified by agents, unless explicitly instructed
 If tasked to edit an `AGENTS.md` file, follow these guidelines:
 
 - Use imperative language. Keep your sentences short and objective.
-- **Do not**
 
 ## CHANGELOG.md
 
@@ -74,7 +63,5 @@ Comments in code _should_ be kept to a minimum. They _should_ only exist to expl
 particular piece of code deviates from a known standard or breaks the reader expectation.
 
 ## SPECS
-
-Specifications
 
 ## AGENT SKILLS
