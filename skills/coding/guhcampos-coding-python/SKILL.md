@@ -1,14 +1,10 @@
 ---
-date created: 2026-09-04 14:37:36
-date modified: 2026-11-03 13:27:36
-date-created: 2026-11-03 09:54:45
-date-modified: 2026-11-07 11:14:52
 description: Use for writing code in Python.
 metadata:
   author: Gustavo Campos
   version: 1.2.0
 name: guhcampos-coding-python
-tags: [tech/coding, tech/ai/agent-skill, tech/software/python]
+
 ---
 
 # COMMON CODE: PYTHON
